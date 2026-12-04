@@ -2,7 +2,7 @@
 
 Did the 2020 travel restrictions actually make Bangalore's air cleaner, and what would the air have looked like without them?
 
-The blog post for this project is [here](https://shoobydo.substack.com/p/the-covid-lockdowns-were-a-breath), and the rest of my projects are on my [portfolio](https://statxsphere.github.io/#projects). All the work is in [`Lockdown_AQI.ipynb`](Lockdown_AQI.ipynb).
+The blog post for this project is [here](https://shoobydo.substack.com/p/the-covid-lockdowns-were-a-breath), and the rest of my projects are on my [portfolio](https://shoeb0x.github.io/#projects). All the work is in [`Lockdown_AQI.ipynb`](Lockdown_AQI.ipynb).
 
 ## What I found
 
